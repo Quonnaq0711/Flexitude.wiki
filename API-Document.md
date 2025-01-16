@@ -4,7 +4,7 @@
 
 ## Database Schema Design
 
-![Database Schema]()
+![Database Schema](https://github.com/Quonnaq0711/Flexitude/blob/fd897db3fc55228c766f219c41828d7aa2a52769/react-vite/src/images/flexitude_scheme.png)
 
 ## USER AUTHENTICATION/AUTHORIZATION
 

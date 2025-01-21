@@ -1,14 +1,14 @@
 **# Welcome to the Flexitude!!**
 
-## API Documentation ##
-
-## Database Schema Design
+## Database Schema Design##
 
 ![Database Schema](https://github.com/Quonnaq0711/Flexitude/blob/fd897db3fc55228c766f219c41828d7aa2a52769/react-vite/src/images/flexitude_scheme.png)
 
 ## Home Page Preview
 
 ![Preview Screenshot](https://github.com/Quonnaq0711/Flexitude/blob/Quonna/react-vite/src/images/Screenshot118.png)
+
+## API Documentation ##
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
